@@ -1,0 +1,1 @@
+"""Ferrari Intelligence — Test Suite."""
