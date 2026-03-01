@@ -167,5 +167,13 @@ pytest tests/ -v
 - Competitive pit stop strategies
 
 ---
+## 👨‍💻 Author
 
-*Built with ❤️ for Scuderia Ferrari*
+**Batuhan Küçükaydın**  
+Software Engineer | Computer Engineer | iOS Developer  
+📫 [LinkedIn](https://linkedin.com/in/batuhankucukaydin) • [GitHub](https://github.com/batukucukaydin) • [Medium](https://medium.com/@batukucukaydin)
+
+---
+
+"Everybody's a Ferrari fan. Even if they say they're not, they are a Ferrari fan." 
+
